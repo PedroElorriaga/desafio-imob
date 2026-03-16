@@ -17,8 +17,10 @@ API HTTP para simular um jogo de compra e aluguel de propriedades entre 4 jogado
 |-- src
 |   |-- main
 |   |   -- app.py
-|   -- service
-|       -- game_service.py
+|   |-- service
+|   |    -- game_service.py
+|   |-- dto
+|   |   -- game_dto.py
 -- README.md
 ```
 
