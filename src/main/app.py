@@ -1,10 +1,11 @@
 from fastapi import FastAPI
 from src.service.game_service import Game
+from src.dto.game_dto import GameResponseDTO
 
 app = FastAPI()
 
 
-@app.get("/jogo/simular", response_model=dict)
+@app.get("/jogo/simular", response_model=GameResponseDTO)
 def simular_jogo():
     game = Game(players={
         "jogador1": {"estilo": "impulsivo", "saldo": 300, "propriedades": [], "posicao": 0, "ativo": True},
