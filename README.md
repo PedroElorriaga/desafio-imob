@@ -96,7 +96,7 @@ Com a API rodando, voce pode acessar:
 
 - Swagger UI: http://localhost:8080/docs
 
-## Documentacao automatica
+## Ajuda da IA
 
 Onde utilizei IA para me ajudar
 
